@@ -1,0 +1,8 @@
+Cleaning step,Rows
+Original rows,541909
+Exact duplicate rows removed,5268
+Cancelled invoice rows removed,9251
+Rows missing CustomerID removed,134658
+Rows with Quantity <= 0 removed,0
+Rows with UnitPrice <= 0 removed,40
+Final clean rows,392692
