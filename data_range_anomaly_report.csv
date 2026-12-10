@@ -1,0 +1,2 @@
+Field,Method,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Outliers_Flagged,Decision
+OrderAmount,IQR (1.5 × IQR),144.9125,1671.5875,1526.6750000000002,-2145.1000000000004,3961.6000000000004,5,Retain and flag; negative values may represent credits/refunds.

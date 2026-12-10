@@ -1,0 +1,10 @@
+Column,Final_Dtype
+CustomerID,string
+Name,string
+Email,string
+Phone,string
+Country,string
+SignupDate,datetime64[ns]
+Category,string
+OrderAmount,Float64
+OrderAmount_Outlier_IQR,boolean

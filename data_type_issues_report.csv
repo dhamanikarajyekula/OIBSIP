@@ -1,0 +1,9 @@
+Column,Raw_Dtype,Expected_Cleaned_Dtype,Issue
+CustomerID,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+Name,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+Email,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+Phone,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+Country,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+SignupDate,object,datetime64[ns],Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+Category,object,string,Excel import stores all source fields as generic object values; explicit types applied during cleaning.
+OrderAmount,object,Float64,Excel import stores all source fields as generic object values; explicit types applied during cleaning.

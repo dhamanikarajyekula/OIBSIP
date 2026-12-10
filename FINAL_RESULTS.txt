@@ -1,0 +1,16 @@
+OIBSIP PROJECT 3 – FINAL RESULTS
+Data Cleaning and Preprocessing
+
+Input worksheet: 155 rows × 8 columns
+Fully blank rows removed: 5
+Embedded repeated header rows removed: 1
+Exact duplicate data rows removed: 7
+Final cleaned dataset: 142 rows × 9 columns
+Final exact duplicates: 0
+Remaining missing values: Email=13, Phone=3, OrderAmount=30
+IQR outliers flagged and retained: 5
+Output: output/cleaned_customer_orders.csv
+
+Missing contact and monetary values were retained rather than imputed.
+Negative amounts in parentheses were parsed as negative values and retained.
+See reports/cleaning_decision_log.csv for the full rationale.

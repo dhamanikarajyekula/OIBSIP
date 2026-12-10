@@ -1,0 +1,10 @@
+Metric,Value,Description
+Rows loaded,155,Rows read from Excel worksheet
+Columns,8,Fields in original workbook
+Fully blank rows,5,Structural empty rows
+Embedded repeated header rows,1,Header repeated within data
+Exact duplicate data rows,7,Excludes blank rows and repeated header
+Total missing cells,91,Includes fully blank rows
+Rows after cleaning,142,Final cleaned record count
+Final missing cells,46,Remaining null contact/amount fields
+Final duplicate rows,0,Expected zero

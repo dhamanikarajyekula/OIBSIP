@@ -1,0 +1,7 @@
+Metric,Before,After,Interpretation
+Rows,155.0,142.0,"Blank rows, repeated header and exact duplicates removed"
+Missing cells,91.0,46.0,Remaining nulls are legitimate unknown contact/amount fields
+Exact duplicate rows,7.0,0.0,Exact duplicates removed
+Fully blank rows,5.0,0.0,Empty rows removed
+Embedded repeated headers,1.0,0.0,Repeated header removed
+Dtype accuracy (%),0.0,100.0,Share of fields matching documented target schema

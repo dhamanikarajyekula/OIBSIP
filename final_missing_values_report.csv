@@ -1,0 +1,10 @@
+,Missing_Count,Missing_Percent
+CustomerID,0,0.0
+Name,0,0.0
+Email,13,9.15
+Phone,3,2.11
+Country,0,0.0
+SignupDate,0,0.0
+Category,0,0.0
+OrderAmount,30,21.13
+OrderAmount_Outlier_IQR,0,0.0

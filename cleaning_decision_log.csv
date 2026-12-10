@@ -1,0 +1,13 @@
+Field_or_Issue,Treatment,Justification
+Fully blank rows,Remove,Rows contain no usable field values; 5 rows removed.
+Embedded repeated header,Remove,A row repeats the column names and is not a customer record; 1 row removed.
+Exact duplicate records,Remove exact duplicates,7 duplicate data rows removed after excluding blank/header artefacts. CustomerID alone was not used for deduplication.
+CustomerID,Keep; string dtype,"No missing IDs remain after blank-row removal. IDs are identifiers, not quantities."
+Name,Trim and title-case,Standardises presentation without changing the underlying identity.
+Email,Trim and lowercase; retain nulls,Email addresses are case-insensitive; missing contact details cannot be safely inferred.
+Phone,Keep as string; normalise punctuation; retain nulls,Phone is a contact identifier; no country calling code is guessed.
+Country,Map aliases to canonical labels,Abbreviations and spelling/case variants are consolidated.
+SignupDate,Parse to datetime,Mixed date formats are parsed; numeric ambiguous dates use month-first interpretation based on clear source examples.
+Category,Map aliases to canonical labels,Equivalent category labels are consolidated into six canonical categories.
+OrderAmount,Parse to nullable float; retain nulls,Currency symbols/separators are removed; parentheses are interpreted as negative values. Missing amounts are not imputed to avoid fabricating revenue.
+IQR outliers,Retain and flag,Five low-end negative amounts are flagged. They may be credits/refunds; no transaction-type evidence justifies deletion or capping.

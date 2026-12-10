@@ -1,0 +1,6 @@
+CustomerID,OrderAmount,OrderAmount_Outlier_IQR
+1044,-2327.22,True
+1056,-2162.45,True
+1117,-2205.91,True
+1066,-2394.04,True
+1065,-2454.49,True
